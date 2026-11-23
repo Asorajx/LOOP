@@ -2,11 +2,9 @@
 
 Personal Project 03
 
-6th November 2026
+Completed: 6 November 2026
 
 ## 1. Overview
-
-**Last Updated: 6 November 2026**
 
 LOOP (Live Object-Oriented Playground) is an interactive Python OOP visualizer designed to make object-oriented programming concepts easier to understand through visual execution.
 
