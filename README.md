@@ -81,5 +81,6 @@ Open **http://127.0.0.1:8000**.
 
 ## Documentation
 
-Latest (V2): [P03-LOOP-v2.pdf](P03-LOOP-v2.pdf)<br>
+Latest (V2): [P03-LOOP-v2.md](docs/P03-LOOP-v2.md)<br>
+Test results (V2): [P03v2-test-results.pdf](docs/P03v2-test-results.pdf)<br>
 Original (V1): [P03-LOOP-v1.pdf](P03-LOOP-v1.pdf)
