@@ -5,3 +5,6 @@
 venv/
 __pycache__/
 *.pyc
+
+# Personal files that are never committed
+/local/

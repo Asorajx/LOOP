@@ -1,8 +1,10 @@
-# LOOP(Live Object-Oriented Playground)
+# Project 03 - LOOP (Live Object-Oriented Playground)
 
-Personal Project 03
+Last updated: 6 November 2026
 
-Completed: 6 November 2026
+Duration: 3 - 4 October 2026
+
+Source code: [github.com/Asorajx/LOOP](https://github.com/Asorajx/LOOP)
 
 ## 1. Overview
 
@@ -12,168 +14,103 @@ It uses three scenarios: Cybersecurity, Library, and Smart Home, where users can
 
 ### 1.1 Problem
 
-Object-oriented programming concepts such as classes, objects, inheritance, encapsulation, and object interactions can be difficult to understand from source code alone.
+Python source code shows what a class defines, but not what happens when it runs: which object calls a method, how objects pass work to each other, or how their attributes change.
 
-Beginners can see what the code says, but may not clearly understand which object is running a method, how objects interact, or how their states change during execution.
+A debugger can show this line by line, as variables and a call stack, but it does not relate what it shows to concepts such as inheritance or encapsulation.
 
 ### 1.2 Solution
 
-LOOP provides an interactive environment for exploring Python OOP concepts through scenario-based simulations.
-
-Users can select a scenario, execute methods, and follow what happens through visual explanations.
-
-LOOP allows users to:
-
-- execute real Python methods through FastAPI.
-- follow source-code highlighting during execution.
-- see object instances and their state changes.
-- visualize method calls through animated circuits.
-- explore method relationships by hovering over methods.
-- observe inheritance and calls using `super()`.
-- follow execution through step-by-step Terminal explanations.
-- control playback using Play, Pause, Previous, Next, Replay, and Reset
-- see automatic scrolling and a compact sticky Terminal to follow the executing code
+LOOP runs each action as real Python code, records what happened, and plays it back step by step in the browser. Source highlighting, animated circuits, object indicators and a Terminal explain each step.
 
 All scenarios are simulations and do not interact with real-world systems.
 
 ### 1.3 Goals
 
-LOOP aims to:
+- Show Python OOP concepts visually as the code runs
+- Clearly distinguish classes from object instances
+- Show method calls and object interactions during execution
+- Demonstrate encapsulation, inheritance, composition, abstraction, and polymorphism
+- Keep Python as the source of truth for simulation state
+- Let users run, pause and step through each action at their own pace
+- Support different scenarios that demonstrate OOP concepts in various contexts
 
-- make Python OOP concepts easier to understand visually.
-- clearly distinguish classes from object instances.
-- show method calls and object interactions during execution.
-- demonstrate encapsulation, inheritance, composition, abstraction, and polymorphism.
-- keep Python as the source of truth for simulation state.
-- provide an interactive and easy-to-follow learning experience.
-- support different scenarios that demonstrate OOP concepts in various contexts.
+### 1.4 Key Features
 
-### 1.4 Features
-
-- Three interactive scenarios: Cybersecurity, Library, and Smart Home.
-- Real Python execution through FastAPI.
-- Interactive source-code display with execution highlighting.
-- Animated circuits showing method calls and object relationships.
-- Method-hover previews without executing code.
-- Object-instance indicators and live state changes.
-- Step-by-step Terminal with Story, Code, Concept, and Changed explanations.
-- Action summaries that reflect successful and unsuccessful outcomes.
-- Interactive OOP Fundamentals with expandable explanations and scenario examples.
-- Previous, Next, Play, Pause, Replay, and Reset controls.
-- Automatic scrolling and a compact sticky Terminal.
-- Optional line numbers and a visualization legend.
-- Light and dark themes with responsive layouts.
-- Keyboard navigation and reduced-motion support.
+| Feature | Description |
+|---|---|
+| Scenarios | Three interactive scenarios: Cybersecurity, Library and Smart Home. |
+| Real Python Execution | Each action runs real Python methods, and the page plays back what happened. |
+| Code Visualization | Source highlighting, animated circuits and object indicators show the code as it runs. |
+| Terminal | Step-by-step Story, Code, Concept and Changed explanations. |
+| Playback Controls | Step through, pause, replay and reset an action. |
+| OOP Fundamentals | Expandable explanations of nine OOP concepts, with examples from the scenarios. |
+| Themes & Accessibility | Light and dark themes, responsive layouts, keyboard navigation and reduced-motion support. |
 
 ## 2. Scope
 
-### 2.1 In Scope
+The current implementation does not provide:
 
-**Simulation**
+- Interaction with real-world systems or external devices
+- User-written Python code or custom scenarios
+- Full Python debugging or interpreter-level tracing
+- User accounts, authentication, or progress tracking
+- Database storage or persistent simulation states
+- Multiplayer or collaborative features
+- AI or machine learning
+- Game mechanics such as scores or win/loss conditions
 
-- Three interactive scenarios: Cybersecurity, Library, and Smart Home.
-- Predefined actions that execute real Python methods.
-- Object interactions and state changes based on the selected actions.
-- Repeatable simulations with independent object states.
-
-**Object-Oriented Programming**
-
-- Classes and object instances.
-- Encapsulation and object state management.
-- Composition and relationships between objects.
-- Abstraction and abstract methods.
-- Inheritance, method overriding, and `super()`.
-- Polymorphism and shared method interfaces.
-- Properties and controlled attribute access.
-
-**Visualization**
-
-- Real Python source-code display.
-- Source-line highlighting during execution.
-- Animated circuits showing method calls and relationships.
-- Hover previews of connected methods.
-- Object-instance indicators and state changes.
-- Terminal history with execution events and OOP explanations.
-
-**User Interface**
-
-- HTML, CSS, and JavaScript frontend.
-- Scenario selection and interactive methods.
-- Previous, Next, Play, Pause, Replay, and Reset controls.
-- Automatic scrolling and a compact sticky Terminal.
-- Optional line numbers and a visualization legend.
-- Light and dark themes.
-- Responsive layouts for desktop and mobile devices.
-
-### 2.2 Out of Scope
-
-- Interaction with real-world systems or external devices.
-- User-written Python code or custom scenarios.
-- Full Python debugging or interpreter-level tracing.
-- User accounts, authentication, or progress tracking.
-- Database storage or persistent simulation states.
-- Multiplayer or collaborative features.
-- AI or machine learning.
-- Game mechanics such as scores or win/loss conditions.
+## 3. Requirements
 
 ### 3.1 Functional Requirements
 
-| No. | Functional Requirement | Description |
-|---|---|---|
-| FR-01 | Scenario Selection | Users can switch between Cybersecurity, Library, and Smart Home scenarios. |
-| FR-02 | Interactive Methods | Users can select predefined Python methods to execute actions. |
-| FR-03 | Python Execution | Selected actions execute real Python methods through FastAPI. |
-| FR-04 | Source Code Display | Users can view the actual Python source code for each scenario. |
-| FR-05 | Execution Highlighting | Executing, waiting, previously executed, and unrelated code are visually distinguished. |
-| FR-06 | Circuit Visualization | Animated circuits show method calls, inheritance, and property access. |
-| FR-07 | Method Hover Preview | Users can hover over methods to highlight their connected circuits without executing code. |
-| FR-08 | Object Instances | Object instances are displayed separately from their classes, with indicators showing their current states. |
-| FR-09 | State Changes | Changes to object attributes are displayed during execution. |
-| FR-10 | Execution Terminal | The Terminal shows execution history, code explanations, and relevant OOP concepts. |
-| FR-11 | Playback Controls | Users can play, pause, step forward, step backward, replay, and reset an execution. |
-| FR-12 | Automatic Scrolling | The interface can automatically follow executing code, with an option to disable this feature. |
-| FR-13 | Compact Terminal | A compact Terminal remains accessible when the original Terminal scrolls out of view. |
-| FR-14 | Display Settings | Users can toggle source-code line numbers, switch themes, and view a legend explaining visual indicators. |
-| FR-15 | Interactive OOP Fundamentals | Users can select an OOP concept to expand its explanation and view an example from LOOP, with smooth transitions and navigation between concepts. |
-| FR-16 | Context-Aware Explanations | Terminal explanations and action summaries reflect the actual execution result, including successful and unsuccessful actions. |
-| FR-17 | Session State Management | Each browser session maintains independent simulation states, which remain available between actions until reset or session expiry. |
+| ID | Requirement |
+|---|---|
+| FR-01 | Switch between the Cybersecurity, Library and Smart Home scenarios. |
+| FR-02 | Select predefined Python methods to run actions. |
+| FR-03 | Run the selected action as real Python methods through FastAPI. |
+| FR-04 | Show the actual Python source code for each scenario. |
+| FR-05 | Visually distinguish executing, waiting, previously executed and unrelated code. |
+| FR-06 | Show method calls, inheritance and property access as animated circuits. |
+| FR-07 | Highlight a method's connected circuits on hover, without running code. |
+| FR-08 | Show object instances separately from their classes, with indicators of their current state. |
+| FR-09 | Show changes to object attributes during execution. |
+| FR-10 | Show execution history, code explanations and the relevant OOP concepts in the Terminal. |
+| FR-11 | Play, pause, step forward, step backward, replay and reset an execution. |
+| FR-12 | Follow executing code with automatic scrolling, with an option to turn it off. |
+| FR-13 | Keep a compact Terminal in view when the main Terminal scrolls out of view. |
+| FR-14 | Toggle source line numbers, switch themes, and show a legend of the visual indicators. |
+| FR-15 | Expand an OOP concept to show its explanation and an example from LOOP, with navigation between concepts. |
+| FR-16 | Reflect the actual result in Terminal explanations and action summaries, for both successful and unsuccessful actions. |
+| FR-17 | Keep a separate simulation state for each browser session between actions, until Reset or one hour without use. |
 
 ### 3.2 Non-Functional Requirements
 
-| No. | Non-Functional Requirement | Description |
+| ID | Category | Requirement |
 |---|---|---|
-| NFR-01 | Safety | LOOP must not interact with real-world systems or external devices through its simulations. |
-| NFR-02 | Simplicity | The interface should use clear labels, intuitive controls, and short explanations. |
-| NFR-03 | Readability | Source code, visual indicators, and explanations should be easy to understand in both themes. |
-| NFR-04 | Accuracy | Visualized execution and object states must reflect the actual Python simulation. |
-| NFR-05 | Performance | Animations, playback, and scrolling should run smoothly without unnecessary delays. |
-| NFR-06 | Responsiveness | The interface should adapt to desktop and mobile screen sizes. |
-| NFR-07 | Accessibility | The interface should support keyboard navigation and reduced-motion preferences where applicable. |
-| NFR-08 | Maintainability | Python logic, JavaScript behaviour, and CSS styling should remain clearly separated. |
-| NFR-09 | Extensibility | Additional scenarios should be addable without major changes to the existing architecture. |
-| NFR-10 | Local Execution | LOOP should require minimal setup to run locally. |
+| NFR-01 | Safety | The simulations never interact with real-world systems or external devices. |
+| NFR-02 | Simplicity | Clear labels, intuitive controls and short explanations. |
+| NFR-03 | Readability | Source code, visual indicators and explanations are easy to read in both themes. |
+| NFR-04 | Accuracy | Visualized execution and object states reflect the actual Python simulation. |
+| NFR-05 | Performance | Animations, playback and scrolling run smoothly without unnecessary delays. |
+| NFR-06 | Responsiveness | The interface adapts to desktop and mobile screen sizes. |
+| NFR-07 | Accessibility | Keyboard navigation, and reduced motion when the system asks for it. |
+| NFR-08 | Maintainability | Python logic, JavaScript behaviour and CSS styling are kept separate. |
+| NFR-09 | Extensibility | New scenarios can be added as separate Python modules without changing the playground. |
+| NFR-10 | Local Execution | Runs locally with Python and two commands. |
 
-## 4. Methodology
+## 4. Setup & Design
 
 ### 4.1 Technology Stack
 
-- Python: Defines OOP classes, simulation logic, object states, and execution tracing.
-- FastAPI: Connects the Python backend to the browser.
-- HTML: Provides the structure of the interface.
-- CSS: Handles layout, themes, highlighting, and animations.
-- JavaScript: Handles user interactions, playback, circuits, and source-code visualization.
+| Technology | Purpose |
+|---|---|
+| Python | OOP classes, simulation logic, object states, and execution tracing |
+| FastAPI | Connects the Python backend to the browser |
+| HTML | Structure of the interface |
+| CSS | Layout, themes, highlighting, and animations |
+| JavaScript | User interactions, playback, circuits, and source-code visualization |
 
-### 4.2 Running the Project
-
-LOOP requires Python 3.11 or newer.
-
-From the project folder, install the required dependencies: `python -m pip install -r requirements.txt`
-
-Start the application: `python -m uvicorn api:app --reload`
-
-Then open `http://127.0.0.1:8000` in a browser.
-
-### 4.3 Application Structure
+### 4.2 System Architecture
 
 LOOP separates Python execution from the browser visualization.
 
@@ -184,20 +121,24 @@ The main execution flow is: Python Scenario → Execution Tracer → FastAPI →
 - FastAPI sends the execution data to the frontend.
 - JavaScript uses this data to update the source-code highlighting, circuits, object indicators, and Terminal.
 
-The project is organized into separate parts:
+### 4.3 Design Decisions
 
-| Component | Purpose |
-|---|---|
-| scenarios/ | Contains the Python classes, actions, and explanations for each scenario. |
-| engine/ | Handles scenario management, source-code information, and execution tracing. |
-| api.py | Provides the API endpoints and manages simulation sessions. |
-| web/ | Contains the frontend HTML, CSS, and JavaScript files. |
-| tests/ | Contains automated tests for the Python simulation and execution system. |
-| assets/ | Contains shared visual assets, including favicon images. |
-| Component | Purpose |
-| scenarios/ | Contains the Python classes, actions, and explanations for each scenario. |
+- Python as the source of truth: Object states and execution results come from real Python methods rather than frontend simulations.
+- Real execution tracing: The tracer records actual Python source lines and method calls.
+- Shared visualization system: All scenarios use the same playback, highlighting, circuit, and Terminal components.
+- Separate classes and objects: The interface displays Python classes alongside their object instances.
+- Consistent circuit colours: Blue represents normal method calls, purple represents `super()` calls, and amber dashed lines represent property access.
+- Extensible scenarios: New scenarios can be added through separate Python modules while reusing the existing frontend.
 
-### 4.4 Main OOP Design
+### 4.4 Installation & Usage
+
+LOOP runs in the browser at [loop-duzg.onrender.com](https://loop-duzg.onrender.com/), with nothing to install. The free hosting service may take a short time to wake up on the first load.
+
+To run it from source, you need Python 3.11 or newer. Run `python -m pip install -r requirements.txt`, then `python -m uvicorn api:app --reload`, and open `http://127.0.0.1:8000` in a browser.
+
+To run the automated tests, install the development dependencies with `python -m pip install -r requirements-dev.txt`, then run `python -m pytest`.
+
+### 4.5 Main OOP Design
 
 Each scenario uses different Python classes to demonstrate OOP concepts.
 
@@ -215,7 +156,7 @@ LOOP also uses shared backend components:
 | Scenario Manager | Loads scenarios, executes selected actions, and prepares data for the frontend. |
 | Source Reader | Retrieves actual Python source code, class information, and line numbers. |
 
-### 4.5 OOP Relationships
+### 4.6 OOP Relationships
 
 LOOP demonstrates several OOP concepts through the three scenarios:
 
@@ -229,7 +170,7 @@ LOOP demonstrates several OOP concepts through the three scenarios:
 - Properties: The `@property` decorator provides controlled access to calculated values.
 - These concepts are demonstrated through actual Python execution rather than predefined visual animations alone.
 
-### 4.6 Execution Flow
+### 4.7 Execution Flow
 
 When a user selects an executable method:
 
@@ -245,7 +186,7 @@ Users can control the playback using Previous, Next, Play, Pause, Replay, and Re
 
 Automatic scrolling can follow the executing code, while a compact sticky Terminal keeps the explanations visible when the original Terminal is out of view.
 
-### 4.7 Scenario Design
+### 4.8 Scenario Design
 
 LOOP currently includes three scenarios:
 
@@ -268,17 +209,6 @@ Each scenario defines its own classes, objects, available actions, and Terminal 
 
 All scenarios use the same execution tracer and visualization system, allowing new scenarios to be added without rebuilding the playground.
 
-### 4.8 Design Decisions
-
-- Python as the source of truth: Object states and execution results come from real Python methods rather than frontend simulations.
-- Real execution tracing: The tracer records actual Python source lines and method calls.
-- Shared visualization system: All scenarios use the same playback, highlighting, circuit, and Terminal components.
-- Separate classes and objects: The interface displays Python classes alongside their object instances.
-- Consistent circuit colours: Blue represents normal method calls, purple represents `super()` calls, and amber dashed lines represent property access.
-- Step-by-step playback: Users can control execution speed and review earlier steps without rerunning the action.
-- Persistent object states: Object changes are retained between actions within the same scenario session until Reset.
-- Extensible scenarios: New scenarios can be added through separate Python modules while reusing the existing frontend.
-
 ### 4.9 Interactive OOP Fundamentals
 
 LOOP includes an interactive Fundamentals section introducing nine OOP concepts: Classes and Objects, Attributes, Properties, Methods, Inheritance, Encapsulation, Polymorphism, Abstraction, and Object Relationships.
@@ -296,7 +226,19 @@ Users can return to the overview by collapsing the concept, clicking outside, or
 
 The design retains the website's flat layout and supports smaller screens, keyboard navigation, and reduced-motion preferences.
 
-## 5. Limitations & Risks
+## 5. Methodology
+
+LOOP was built in two versions. The first version, in October, was a guided website where animations showed OOP ideas alongside the scenario code.
+
+The second version, in November, rebuilt LOOP as a code-first playground. Python now runs each action for real, a tracer records what happens, and the browser plays the recorded steps back. Once the shared playback, circuits and Terminal worked for the Cybersecurity scenario, the Library and Smart Home scenarios were added as separate folders without changing the playground.
+
+## 6. Testing & Findings
+
+Features were tested by hand in the browser. The results, with screenshots referenced as Figures, are in [P03v2-test-results.pdf](P03v2-test-results.pdf).
+
+LOOP also has 59 automated pytest tests in [tests](../tests), covering each scenario, the tracer, the action summaries, story coverage and the frontend files.
+
+## 7. Limitations & Risks
 
 - The scenarios are simplified examples and may not fully represent real-world systems.
 - Users can only execute predefined actions and cannot write or run their own Python code.
@@ -308,11 +250,7 @@ The design retains the website's flat layout and supports smaller screens, keybo
 - The frontend must remain synchronized with the recorded Python execution and object states.
 - The interface and explanations may need further refinement based on user feedback.
 
-## 6. Testings and Findings
-
-Screenshots referenced as Figures are in [P03v2-test-results.pdf](P03v2-test-results.pdf).
-
-## 7. Challenges
+## 8. Challenges
 
 | Challenge | How it was handled |
 |---|---|
@@ -329,11 +267,21 @@ Screenshots referenced as Figures are in [P03v2-test-results.pdf](P03v2-test-res
 | Long source-code sections made it difficult to view the executing code and Terminal explanations together. | Automatic scrolling and a compact sticky Terminal were introduced, with manual scrolling taking priority when users want to explore independently. |
 | The original JavaScript and CSS files became too large to maintain easily. | They were divided into smaller files based on responsibilities such as playback, circuits, source-code display, panels, and scrolling. |
 
-## 8. Improvements
+## 9. Lessons Learned
 
-- Adding more interactive scenarios to demonstrate OOP concepts in different contexts.
-- Introducing optional guided lessons for beginners.
-- Connecting Terminal OOP concept labels directly to their expanded Fundamentals explanations.
-- Improving accessibility, particularly screen-reader navigation.
-- Further refining mobile layouts and scrolling behaviour.
-- Gathering user feedback to improve the clarity of stories, explanations, and visualizations.
+- Drive visualizations from real execution, not imitation. Animations that only imitate the code drift away from it, while replaying what Python actually did keeps them accurate.
+- Build one shared system before adding variations. One playback system for every scenario made new scenarios cheap to add, while separate logic for each would have multiplied every fix.
+- Use fewer visual signals, consistently. More colours and effects made execution harder to follow, while fewer highlight states explained more.
+- Split large files by responsibility early. The JavaScript and CSS files became hard to change before they were divided.
+
+## 10. Future Improvements
+
+- **Content**
+  - Add more interactive scenarios to show OOP concepts in different contexts.
+  - Introduce optional guided lessons for beginners.
+- **Explanations**
+  - Link Terminal OOP concept labels directly to their expanded Fundamentals explanations.
+  - Gather user feedback to improve the clarity of stories, explanations, and visualizations.
+- **Accessibility & Layout**
+  - Improve accessibility, particularly screen-reader navigation.
+  - Refine mobile layouts and scrolling behaviour further.
